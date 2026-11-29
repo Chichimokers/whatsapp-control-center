@@ -2,6 +2,8 @@
 
 Aplicación **local y gratuita** para administrar tu WhatsApp desde un dashboard web en Windows 10/11. Sin APIs de pago, sin SaaS, sin servicios cloud. Todo se ejecuta en tu PC.
 
+Repositorio: **https://github.com/Chichimokers/whatsapp-control-center**
+
 > Baileys es una integración no oficial de WhatsApp Web. Úsala de forma responsable y respetando los términos de WhatsApp. Consulta [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md).
 
 ## Requisitos
