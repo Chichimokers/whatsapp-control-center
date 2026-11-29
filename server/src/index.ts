@@ -105,6 +105,10 @@ async function bootstrap() {
     }
   })
 
+  server.on('error', err => {
+    logger.error({ err, host: config.host, port: config.port }, 'no se pudo abrir el puerto; elige otro con WACC_PORT')
+    process.exit(1)
+  })
   server.listen(config.port, config.host, () => {
     fs.writeFileSync(path.join(config.dataDir, 'server.pid'), String(process.pid))
     logger.info(`WhatsApp Control Center escuchando en http://${config.host}:${config.port}`)

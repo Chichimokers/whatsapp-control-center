@@ -18,13 +18,13 @@ if not exist dist\server\src\index.js (
 )
 
 set "PORT_ELEGIDO="
-for %%P in (3000 3001 3002 3003 3004 3005) do (
-  netstat -ano | findstr ":%%P " >nul
-  if errorlevel 1 (
+for %%P in (8080 8081 8888 9000 18080 28080) do (
+  powershell -NoProfile -Command "try { $l=[Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback,%%P); $l.Start(); $l.Stop(); exit 0 } catch { exit 1 }" >nul 2>&1
+  if not errorlevel 1 (
     if not defined PORT_ELEGIDO set "PORT_ELEGIDO=%%P"
   )
 )
-if not defined PORT_ELEGIDO set "PORT_ELEGIDO=3010"
+if not defined PORT_ELEGIDO set "PORT_ELEGIDO=8080"
 
 echo.
 echo ============================================================
