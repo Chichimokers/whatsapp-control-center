@@ -261,11 +261,13 @@ export class AiAgentService {
     }
 
     const named = await productService.findMentioned(msg.text)
-    if (!this.hasCommercialIntent(msg.text, named.map(n => n.name))) return null
     if (named.length) {
       const pubs = await publicationService.forProduct(named[0].id, await this.setting('dmContextMinutes', 4320))
+      // Mencionar un producto con publicación activa basta para responder,
+      // aunque el mensaje no lleve signo de pregunta.
       if (pubs.length) return { publicationId: pubs[0].id, productId: named[0].id, source: 'dm_named_active_product' }
     }
+    if (!this.hasCommercialIntent(msg.text, named.map(n => n.name))) return null
     if (conversation?.productId && conversation.publicationId) {
       const stillActive = await prisma.publication.findUnique({ where: { id: conversation.publicationId } })
       if (stillActive && stillActive.agentEnabled && (!stillActive.serviceWindowUntil || stillActive.serviceWindowUntil > new Date())) {

@@ -142,7 +142,8 @@ export class BaileysProvider implements WhatsAppProvider {
         browser: Browsers.ubuntu('Chrome'),
         logger: log,
         syncFullHistory: true,
-        markOnlineOnConnect: false,
+        // Mantenerse disponible ayuda a recibir los mensajes entrantes en vivo.
+        markOnlineOnConnect: true,
         getMessage: async () => undefined,
       })
       this.sock = sock
@@ -204,6 +205,7 @@ export class BaileysProvider implements WhatsAppProvider {
           }
           if (this.reconnectTimer) { clearTimeout(this.reconnectTimer); this.reconnectTimer = null }
           this.reconnectDelay = 3000
+          void sock.sendPresenceUpdate('available').catch(() => undefined)
           this.setState({
             state: 'connected',
             jid,
