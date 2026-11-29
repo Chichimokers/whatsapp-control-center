@@ -37,11 +37,17 @@ function deployMigrations() {
 
 // Baileys/libsignal imprime volcados internos ("Closing session") directamente
 // por console.log; se ocultan para que la consola muestre solo eventos útiles.
+const isNoise = (value: unknown) =>
+  typeof value === 'string' &&
+  (value.startsWith('Closing session:') ||
+   value.startsWith('Session error:') ||
+   value.startsWith('Failed to decrypt message with any known session') ||
+   value.includes('MessageCounterError: Key used already'))
+
 const originalLog = console.log.bind(console)
-console.log = (...args: unknown[]) => {
-  if (typeof args[0] === 'string' && (args[0].startsWith('Closing session:') || args[0].startsWith('Session error:'))) return
-  originalLog(...args)
-}
+console.log = (...args: unknown[]) => { if (!isNoise(args[0])) originalLog(...args) }
+const originalError = console.error.bind(console)
+console.error = (...args: unknown[]) => { if (!isNoise(args[0])) originalError(...args) }
 
 process.on('unhandledRejection', reason => {
   logger.error({ reason }, 'promesa no manejada (normalmente consulta interna de Baileys)')
