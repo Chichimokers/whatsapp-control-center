@@ -1,0 +1,36 @@
+﻿2026-11-26 14:30:28  === INICIO: deshabilitar elementos autorizados ===
+2026-11-26 14:30:31  Respaldo guardado: D:\Proyectos\wasapventa\Windows_Performance_Audit\original_configuration\services_startup_backup.json
+2026-11-26 14:30:31  Detenido servicio: DiagTrack
+2026-11-26 14:30:31  Deshabilitado servicio: DiagTrack
+2026-11-26 14:30:31  Deshabilitado servicio: GoogleUpdaterInternalService159.0.8140.0
+2026-11-26 14:30:31  Deshabilitado servicio: GoogleUpdaterService159.0.8140.0
+2026-11-26 14:30:31  Deshabilitado servicio: edgeupdate
+2026-11-26 14:30:31  Deshabilitado servicio: edgeupdatem
+2026-11-26 14:30:31  Detenido servicio: PrivateInternetAccessService
+2026-11-26 14:30:31  Deshabilitado servicio: PrivateInternetAccessService
+2026-11-26 14:30:37  Detenido servicio: TeamViewer
+2026-11-26 14:30:37  Deshabilitado servicio: TeamViewer
+2026-11-26 14:30:37  Detenido servicio: UltraViewService
+2026-11-26 14:30:37  Deshabilitado servicio: UltraViewService
+2026-11-26 14:30:38  Deshabilitada tarea: WpsExternal_erne_interval
+2026-11-26 14:30:38  Deshabilitada tarea: WpsUpdateLogonTask_erne
+2026-11-26 14:30:38  Deshabilitada tarea: WpsUpdateTask_erne
+2026-11-26 14:30:38  Eliminada entrada de inicio: MicrosoftEdgeAutoLaunch_53A60A01DC1FFF5D79FAC94A31E3670E
+2026-11-26 14:30:38  Eliminada entrada de inicio: Adobe CCXProcess
+2026-11-26 14:30:38  Eliminada entrada de inicio: SunJavaUpdateSched
+2026-11-26 14:30:38  --- Estado tras el cambio ---
+2026-11-26 14:30:38    DiagTrack: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    GoogleUpdaterInternalService159.0.8140.0: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    GoogleUpdaterService159.0.8140.0: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    edgeupdate: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    edgeupdatem: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    PrivateInternetAccessService: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    TeamViewer: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    UltraViewService: Status=Stopped StartType=Disabled
+2026-11-26 14:30:38    WpsExternal_erne_interval: State=Disabled
+2026-11-26 14:30:38    WpsUpdateLogonTask_erne: State=Disabled
+2026-11-26 14:30:39    WpsUpdateTask_erne: State=Disabled
+2026-11-26 14:30:39    MicrosoftEdgeAutoLaunch_53A60A01DC1FFF5D79FAC94A31E3670E: presente=False
+2026-11-26 14:30:39    Adobe CCXProcess: presente=False
+2026-11-26 14:30:39    SunJavaUpdateSched: presente=False
+2026-11-26 14:30:39  === FIN (no se ha reiniciado el equipo) ===

@@ -1,0 +1,639 @@
+GUID de plan de energía: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (Alto rendimiento)
+  Alias de GUID: SCHEME_MIN
+  GUID de subgrupo: 54533251-82be-4824-96c1-47b60b740d00  (Administración de energía del procesador)
+    Alias de GUID: SUB_PROCESSOR
+    GUID de configuración de energía: 06cadf0e-64ed-448a-8927-ce7bf90eb35d  (Umbral de aumento de rendimiento de procesador)
+      Alias de GUID: PERFINCTHRESHOLD
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000001e
+    Índice de configuración de corriente continua actual: 0x0000001e
+
+    GUID de configuración de energía: 06cadf0e-64ed-448a-8927-ce7bf90eb35e  (Límite de aumento del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFINCTHRESHOLD1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000003c
+    Índice de configuración de corriente continua actual: 0x0000005a
+
+    GUID de configuración de energía: 0cc5b647-c1df-4637-891a-dec35c318583  (Mínima detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPMINCORES
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: 0cc5b647-c1df-4637-891a-dec35c318584  (Mínimo de núcleos de detención de núcleos para el rendimiento del procesador de la eficiencia energética de clase 1)
+      Alias de GUID: CPMINCORES1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 12a0ab44-fe28-4fa9-b3bd-4b64f44960a6  (Umbral de reducción de rendimiento de procesador)
+      Alias de GUID: PERFDECTHRESHOLD
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000000a
+    Índice de configuración de corriente continua actual: 0x0000000a
+
+    GUID de configuración de energía: 12a0ab44-fe28-4fa9-b3bd-4b64f44960a7  (Límite de reducción del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFDECTHRESHOLD1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000014
+    Índice de configuración de corriente continua actual: 0x0000001e
+
+    GUID de configuración de energía: 1facfc65-a930-4bc5-9f38-504ec097bbc0  (Rendimiento inicial para la eficiencia energética de clase 1 cuando está reactivado)
+      Alias de GUID: HETEROCLASS1INITIALPERF
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000032
+    Índice de configuración de corriente continua actual: 0x00000032
+
+    GUID de configuración de energía: 2430ab6f-a520-44a2-9601-f7f23b5134b1  (Umbral de simultaneidad de detención de núcleos del rendimiento del procesador)
+      Alias de GUID: CPCONCURRENCY
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000061
+    Índice de configuración de corriente continua actual: 0x00000061
+
+    GUID de configuración de energía: 2ddd5a84-5a71-437e-912a-db0b8c788732  (Tiempo de aumento de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPINCREASETIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000007
+    Índice de configuración de corriente continua actual: 0x00000007
+
+    GUID de configuración de energía: 36687f9e-e3a5-4dbf-b1dc-15eb381c6863  (Directiva de preferencia de rendimiento de energía del procesador)
+      Alias de GUID: PERFEPP
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 36687f9e-e3a5-4dbf-b1dc-15eb381c6864  (Directiva de preferencias de rendimiento de energía del procesador de eficiencia energética clase 1)
+      Alias de GUID: PERFEPP1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 3b04d4fd-1cc7-4f23-ab1c-d1337819c4bb  (Permitir estados de aceleración)
+      Alias de GUID: THROTTLING
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Desactivar
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Activar
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Automático
+    Índice de configuración de corriente alterna actual: 0x00000002
+    Índice de configuración de corriente continua actual: 0x00000002
+
+    GUID de configuración de energía: 4009efa7-e72d-4cba-9edf-91084ea8cbc3  (Tiempo de aumento del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: HETEROINCREASETIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 40fbefc7-2e9d-4d25-a185-0cfd8574bac6  (Directiva de reducción de rendimiento de procesador)
+      Alias de GUID: PERFDECPOL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Ideal
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Sencillo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Variación máxima
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 40fbefc7-2e9d-4d25-a185-0cfd8574bac7  (Directiva de reducción del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFDECPOL1
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Ideal
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Sencillo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Variación máxima
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 447235c7-6a8d-4cc0-8e24-9eaf70b96e2b  (Estado de rendimiento detenido de la detención de núcleo de rendimiento de procesador)
+      Alias de GUID: CPPERF
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Sin preferencia
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Estado de rendimiento más profundo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Estado de rendimiento más ligero
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 447235c7-6a8d-4cc0-8e24-9eaf70b96e2c  (Estado de rendimiento reactivado de detención de núcleos de rendimiento de procesador para la eficiencia energética de clase 1)
+      Alias de GUID: CPPERF1
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Sin preferencia
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Estado de rendimiento más profundo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Estado de rendimiento más ligero
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 45bcc044-d885-43e2-8605-ee0ec6e96b59  (Directiva de mejora del rendimiento del procesador)
+      Alias de GUID: PERFBOOSTPOL
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: 465e1f50-b610-473a-ab58-00d1077dc418  (Directiva de aumento de rendimiento de procesador)
+      Alias de GUID: PERFINCPOL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Ideal
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Sencillo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Variación máxima
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: IdealAggressive
+    Índice de configuración de corriente alterna actual: 0x00000002
+    Índice de configuración de corriente continua actual: 0x00000002
+
+    GUID de configuración de energía: 465e1f50-b610-473a-ab58-00d1077dc419  (Directiva de aumento del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFINCPOL1
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Ideal
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Sencillo
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Variación máxima
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: IdealAggressive
+    Índice de configuración de corriente alterna actual: 0x00000003
+    Índice de configuración de corriente continua actual: 0x00000003
+
+    GUID de configuración de energía: 4b92d758-5a24-4851-a470-815d78aee119  (Umbral de disminución de nivel de inactividad de procesador)
+      Alias de GUID: IDLEDEMOTE
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000028
+    Índice de configuración de corriente continua actual: 0x00000028
+
+    GUID de configuración de energía: 4bdaf4e9-d103-46d7-a5f0-6280121616ef  (Umbral de distribución de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPDISTRIBUTION
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000005a
+    Índice de configuración de corriente continua actual: 0x0000005a
+
+    GUID de configuración de energía: 4d2b0152-7d5c-498b-88e2-34345392a2c5  (Intervalo de comprobación de tiempo de rendimiento de procesador)
+      Alias de GUID: PERFCHECK
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00001388
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Milisegundos
+    Índice de configuración de corriente alterna actual: 0x0000000f
+    Índice de configuración de corriente continua actual: 0x0000000f
+
+    GUID de configuración de energía: 4e4450b3-6179-4e91-b8f1-5bb9938f81a1  (Ciclos de trabajo del procesador)
+      Alias de GUID: PERFDUTYCYCLING
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Deshabilitado
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Habilitado
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 5d76a2ca-e8c0-402f-a133-2158492d58ad  (Inactividad de procesador deshabilitada)
+      Alias de GUID: IDLEDISABLE
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Habilitar inactividad
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Deshabilitar inactividad
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 616cdaa5-695e-4545-97ad-97dc2d1bdd88  (Mínimo de núcleos o de paquetes reactivados de sugerencias de sensibilidad de latencia)
+      Alias de GUID: LATENCYHINTUNPARK
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000032
+    Índice de configuración de corriente continua actual: 0x00000032
+
+    GUID de configuración de energía: 616cdaa5-695e-4545-97ad-97dc2d1bdd89  (Mínimo núcleos o de paquetes reactivados de sugerencias de sensibilidad de latencia para la eficiencia energética de clase 1)
+      Alias de GUID: LATENCYHINTUNPARK1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 619b7505-003b-4e82-b7a6-4dd29c300971  (Rendimiento del procesador según las sugerencias de sensibilidad de latencia)
+      Alias de GUID: LATENCYHINTPERF
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000063
+    Índice de configuración de corriente continua actual: 0x00000063
+
+    GUID de configuración de energía: 619b7505-003b-4e82-b7a6-4dd29c300972  (Rendimiento del procesador de sugerencia de sensibilidad de latencia para la eficiencia energética de clase 1)
+      Alias de GUID: LATENCYHINTPERF1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000032
+    Índice de configuración de corriente continua actual: 0x00000032
+
+    GUID de configuración de energía: 6c2993b0-8f48-481f-bcc6-00dd2742aa06  (Escalado de umbral de inactividad de procesador)
+      Alias de GUID: IDLESCALING
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Deshabilitar escalado
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Habilitar escalado
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 71021b41-c749-4d21-be74-a00f335d582b  (Directiva de reducción de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPDECREASEPOL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Número ideal de núcleos
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Núcleo único
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Todos los núcleos posibles
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Un octavo de los núcleos
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 75b0ae3f-bce0-45a7-8c89-c9611c25e100  (Frecuencia máxima del procesador)
+      Alias de GUID: PROCFREQMAX
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0xffffffff
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: MHz
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 75b0ae3f-bce0-45a7-8c89-c9611c25e101  (Frecuencia máxima del procesador para el procesador de eficiencia energética de clase 1)
+      Alias de GUID: PROCFREQMAX1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0xffffffff
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: MHz
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 7b224883-b3cc-4d79-819f-8374152cbe7c  (Umbral de aumento de nivel de inactividad de procesador)
+      Alias de GUID: IDLEPROMOTE
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000003c
+    Índice de configuración de corriente continua actual: 0x0000003c
+
+    GUID de configuración de energía: 7d24baa7-0b84-480f-840c-1b0743c00f5f  (Recuento del historial de rendimiento del procesador)
+      Alias de GUID: PERFHISTORY
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000080
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 7d24baa7-0b84-480f-840c-1b0743c00f60  (Recuento del historial de rendimiento del procesador para la eficiencia energética de clase 1.)
+      Alias de GUID: PERFHISTORY1
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000080
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 7f2492b6-60b1-45e5-ae55-773f8cd5caec  (Tiempo de reducción del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: HETERODECREASETIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000003
+    Índice de configuración de corriente continua actual: 0x00000003
+
+    GUID de configuración de energía: 7f2f5cfa-f10c-4823-b5e1-e93ae85f46b5  (Directiva heterogénea en efecto)
+      Alias de GUID: HETEROPOLICY
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Usar directiva heterogénea 0
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Usar directiva heterogénea 1
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Usar directiva heterogénea 2
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Usar directiva heterogénea 3
+      Índice de configuración posible: 004
+      Nombre descriptivo de configuración posible: Usar directiva heterogénea 4
+    Índice de configuración de corriente alterna actual: 0x00000004
+    Índice de configuración de corriente continua actual: 0x00000004
+
+    GUID de configuración de energía: 893dee8e-2bef-41e0-89c6-b55d0929964c  (Estado mínimo del procesador)
+      Alias de GUID: PROCTHROTTLEMIN
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000005
+
+    GUID de configuración de energía: 893dee8e-2bef-41e0-89c6-b55d0929964d  (Estado mínimo del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PROCTHROTTLEMIN1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000005
+
+    GUID de configuración de energía: 8baa4a8a-14c6-4451-8e8b-14bdbd197537  (Modo autónomo de rendimiento del procesador)
+      Alias de GUID: PERFAUTONOMOUS
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Deshabilitado
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Habilitado
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 93b8b6dc-0698-4d1c-9ee4-0644e900c85d  (Programación de directiva de subprocesos heterogénea)
+      Alias de GUID: SCHEDPOLICY
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Todos los procesadores
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Procesadores de alto rendimiento
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Preferir procesadores de alto rendimiento
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Procesadores eficientes de energía
+      Índice de configuración posible: 004
+      Nombre descriptivo de configuración posible: Preferir procesadores eficientes de energía
+      Índice de configuración posible: 005
+      Nombre descriptivo de configuración posible: Automático
+    Índice de configuración de corriente alterna actual: 0x00000005
+    Índice de configuración de corriente continua actual: 0x00000005
+
+    GUID de configuración de energía: 943c8cb6-6f93-4227-ad87-e9a3feec08d1  (Umbral de sobreutilización de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPOVERUTIL
+      Mínima configuración posible: 0x00000005
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x0000003c
+    Índice de configuración de corriente continua actual: 0x0000003c
+
+    GUID de configuración de energía: 94d3a615-a899-4ac5-ae2b-e4d8f634367f  (Directiva de refrigeración del sistema)
+      Alias de GUID: SYSCOOLPOL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Pasivo
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Activo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 97cfac41-2217-47eb-992d-618b1977c907  (Latencia de detención flexible del núcleo de rendimiento del procesador)
+      Alias de GUID: SOFTPARKLATENCY
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0xffffffff
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Microsegundos
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: 984cf492-3bed-4488-a8f9-4286c97bf5aa  (Tiempo de aumento de rendimiento de procesador)
+      Alias de GUID: PERFINCTIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 984cf492-3bed-4488-a8f9-4286c97bf5ab  (Tiempo de aumento del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFINCTIME1
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: 9943e905-9a30-4ec1-9b99-44dd3b76f7a2  (Estado máximo de inactividad de procesador)
+      Alias de GUID: IDLESTATEMAX
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000014
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Tipo de estado
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: b000397d-9b0b-483d-98c9-692a6060cfbf  (Umbral de aumento de nivel de rendimiento del procesador para el aumento del número de procesadores de eficiencia energética de clase 1)
+      Alias de GUID: HETEROINCREASETHRESHOLD
+    Índice de configuración de corriente alterna actual: 0x000000ff
+    Índice de configuración de corriente continua actual: 0x000000ff
+
+    GUID de configuración de energía: bae08b81-2d5e-4688-ad6a-13243356654b  (Directiva heterogénea de programación de subprocesos de ejecución breve)
+      Alias de GUID: SHORTSCHEDPOLICY
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Todos los procesadores
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Procesadores de alto rendimiento
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Preferir procesadores de alto rendimiento
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Procesadores eficientes de energía
+      Índice de configuración posible: 004
+      Nombre descriptivo de configuración posible: Preferir procesadores eficientes de energía
+      Índice de configuración posible: 005
+      Nombre descriptivo de configuración posible: Automático
+    Índice de configuración de corriente alterna actual: 0x00000005
+    Índice de configuración de corriente continua actual: 0x00000005
+
+    GUID de configuración de energía: bc5038f7-23e0-4960-96da-33abaf5935ec  (Estado máximo del procesador)
+      Alias de GUID: PROCTHROTTLEMAX
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: bc5038f7-23e0-4960-96da-33abaf5935ed  (Estado máximo del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PROCTHROTTLEMAX1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: be337238-0d82-4146-a960-4f3749d470c7  (Modo de mejora del rendimiento del procesador)
+      Alias de GUID: PERFBOOSTMODE
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Deshabilitado
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Habilitado
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Agresiva
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Eficiencia habilitada
+      Índice de configuración posible: 004
+      Nombre descriptivo de configuración posible: Eficiencia agresiva
+      Índice de configuración posible: 005
+      Nombre descriptivo de configuración posible: Agresivo en garantizado
+      Índice de configuración posible: 006
+      Nombre descriptivo de configuración posible: Agresivo eficiente en garantizado
+    Índice de configuración de corriente alterna actual: 0x00000002
+    Índice de configuración de corriente continua actual: 0x00000002
+
+    GUID de configuración de energía: c4581c31-89ab-4597-8e2b-9c9cab440e6b  (Comprobación de tiempo de inactividad de procesador)
+      Alias de GUID: IDLECHECK
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00030d40
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Microsegundos
+    Índice de configuración de corriente alterna actual: 0x0000c350
+    Índice de configuración de corriente continua actual: 0x0000c350
+
+    GUID de configuración de energía: c7be0679-2817-4d69-9d02-519a537ed0c6  (Directiva de aumento de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPINCREASEPOL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Número ideal de núcleos
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Núcleo único
+      Índice de configuración posible: 002
+      Nombre descriptivo de configuración posible: Todos los núcleos posibles
+      Índice de configuración posible: 003
+      Nombre descriptivo de configuración posible: Un octavo de los núcleos
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: cfeda3d0-7697-4566-a922-a9086cd49dfa  (Período de actividad autónoma del procesador)
+      Alias de GUID: PERFAUTONOMOUSWINDOW
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x4bb2a980
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Microsegundos
+    Índice de configuración de corriente alterna actual: 0x00007530
+    Índice de configuración de corriente continua actual: 0x00007530
+
+    GUID de configuración de energía: d8edeb9b-95cf-4f95-a73c-b061973693c8  (Tiempo de reducción de rendimiento de procesador)
+      Alias de GUID: PERFDECTIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000001
+    Índice de configuración de corriente continua actual: 0x00000001
+
+    GUID de configuración de energía: d8edeb9b-95cf-4f95-a73c-b061973693c9  (Tiempo de reducción del rendimiento del procesador para la eficiencia energética de clase 1)
+      Alias de GUID: PERFDECTIME1
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000002
+    Índice de configuración de corriente continua actual: 0x00000002
+
+    GUID de configuración de energía: dfd10d17-d5eb-45dd-877a-9a34ddd15c82  (Tiempo de reducción de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPDECREASETIME
+      Mínima configuración posible: 0x00000001
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: Intervalos de comprobación de tiempo
+    Índice de configuración de corriente alterna actual: 0x00000014
+    Índice de configuración de corriente continua actual: 0x00000014
+
+    GUID de configuración de energía: e0007330-f589-42ed-a401-5ddb10e785d3  (Distribución de utilidad de detención de núcleos de rendimiento de procesador)
+      Alias de GUID: DISTRIBUTEUTIL
+      Índice de configuración posible: 000
+      Nombre descriptivo de configuración posible: Deshabilitado
+      Índice de configuración posible: 001
+      Nombre descriptivo de configuración posible: Habilitado
+    Índice de configuración de corriente alterna actual: 0x00000000
+    Índice de configuración de corriente continua actual: 0x00000000
+
+    GUID de configuración de energía: ea062031-0e34-4ff1-9b6d-eb1059334028  (Máxima detención de núcleos de rendimiento de procesador)
+      Alias de GUID: CPMAXCORES
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: ea062031-0e34-4ff1-9b6d-eb1059334029  (Máximo de núcleos de detención de núcleos para el rendimiento del procesador de la eficiencia energética de clase 1)
+      Alias de GUID: CPMAXCORES1
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+
+    GUID de configuración de energía: f735a673-2066-4f80-a0c5-ddee0cf1bf5d  (Umbral de capacidad de aumento de la simultaneidad de detención de núcleos del rendimiento del procesador)
+      Alias de GUID: CPHEADROOM
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000014
+    Índice de configuración de corriente continua actual: 0x00000014
+
+    GUID de configuración de energía: f8861c27-95e7-475c-865b-13c0cb3f9d6b  (Umbral de disminución de nivel de rendimiento del procesador para la reducción del número de procesadores de eficiencia energética de clase 1)
+      Alias de GUID: HETERODECREASETHRESHOLD
+    Índice de configuración de corriente alterna actual: 0x000000ff
+    Índice de configuración de corriente continua actual: 0x000000ff
+
+    GUID de configuración de energía: fddc842b-8364-4edc-94cf-c17f60de1c80  (Rendimiento mínimo para la eficiencia energética de clase 0 cuando hay procesadores de la eficiencia energética de clase 1 reactivados)
+      Alias de GUID: HETEROCLASS0FLOORPERF
+      Mínima configuración posible: 0x00000000
+      Máxima configuración posible: 0x00000064
+      Incremento de configuración posible: 0x00000001
+      Unidades de configuración posibles: %
+    Índice de configuración de corriente alterna actual: 0x00000064
+    Índice de configuración de corriente continua actual: 0x00000064
+

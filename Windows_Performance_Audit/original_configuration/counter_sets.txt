@@ -1,0 +1,151 @@
+{2ce6f97d-0b01-47c4-bc1b-511feda013d4}
+{483b4aee-ba94-4b73-96a5-ccdd02b74c43}
+{7d937e49-cfd5-438f-af4f-b3047d90a5c3}
+{921ca86d-4f4c-47a5-a0c4-5e22a035ac82}
+{960db321-cfbb-4c4a-99d4-0aa6335748cd}
+{f3e82f6e-9df4-425d-a5d5-3a9832005b16}
+Actividad de disco del sistema de archivos
+Actividad de RDMA
+Actividad de tarjeta de interfaz de red física
+Actividad de tarjeta de interfaz de red por procesador
+Adaptador de red heredado de Hyper-V
+Adaptador de red virtual de Hyper-V
+Administración de GPU raíz de RemoteFX
+Administrador de memoria de proceso de trabajo de VM de Hyper-V
+Almacenamiento en caché del lado cliente
+Aplicaciones del Administrador de autorización
+AppV Client Streamed Data Percentage
+Archivos sin conexión
+BitLocker
+BranchCache
+Bus de máquina virtual de Hyper-V
+Búsquedas LSA
+Caché de escritura de los espacios de almacenamiento
+Canalización de Pacer
+Ciclos de actividad de red por procesador
+Clasificar de WFP
+Cliente Teredo
+Colas de solicitudes de servicio HTTP
+CommonBuffer de XHCI
+Comunicación remota de VM de Hyper-V
+Conexión de SMB Directo
+Conexiones IPsec
+Configuración de Hyper-V
+Conmutador virtual de Hyper-V
+Contadores de recepción de PacketDirect
+Contadores de rendimiento de SMB Virtual
+Contadores de transmisión de PacketDirect
+Controlador IPsec
+Controlador VID VM de Hyper-V
+Controladora IDE virtual de Hyper-V (emulada)
+Diagnóstico de rendimiento de TCP/IP (por CPU)
+Diagnóstico de rendimiento de TCPIP
+Directiva QoS de red
+Disco virtual de espacios de almacenamiento
+Dispositivo Bluetooth
+Dispositivo de almacenamiento virtual de Hyper-V
+DNS64 global
+DRT de espacios de almacenamiento
+E/S de canalización de dispositivo virtual de VM de Hyper-V
+Equilibrador de memoria dinámica de Hyper-V
+Estadísticas de cuotas de WSMan
+Filtro de recepción de PacketDirect
+Filtro QoS de almacenamiento - Flujo
+Filtro QoS de almacenamiento - Volumen
+Flujo de Pacer
+Flujo de trabajo de PowerShell
+GPU Adapter Memory
+GPU Engine
+GPU Local Adapter Memory
+GPU Non Local Adapter Memory
+GPU Process Memory
+Gráficos RemoteFX
+Grupos de direcciones URL de servicio HTTP
+Guardar, crear instantáneas y restaurar en VM de Hyper-V
+Hipervisor Hyper-V
+Hyper-V Virtual Machine Bus Pipes
+Hyper-V Virtual Machine Bus Provider Pipes
+ICMP de WinNAT
+IKEv1, IKEv2 y AuthIP genéricos
+Información del procesador
+Información sobre la zona térmica
+Instancia de WinNAT
+Interrupptor XHCI
+IPHTTPS global
+IPv4 AuthIP de IPsec
+IPv4 IKEv1 de IPsec
+IPv4 IKEv2 de IPsec
+IPv6 AuthIP de IPsec
+IPv6 IKEv1 de IPsec
+IPv6 IKEv2 de IPsec
+Máquina virtual de memoria dinámica de Hyper-V
+Medidor de energía
+Medidor de energía
+Microsoft Winsock BSP
+Migración en vivo de VM de Hyper-V
+Netlogon
+Nivel de espacios de almacenamiento
+Nodo NUMA de VID de máquina virtual de Hyper-V
+Partición de hipervisor de Hyper-V
+Partición de VID de máquina virtual de Hyper-V
+Partición raíz del hipervisor Hyper-V
+Procesador de conmutador virtual de Hyper-V
+Procesador lógico del hipervisor Hyper-V
+Procesador virtual de trabajo de Hyper-V
+Procesador virtual del hipervisor de Hyper-V
+Procesador virtual raíz del hipervisor de Hyper-V
+Profundidad de cola de PacketDirect
+Protocolo de resolución de nombres de mismo nivel
+Puerto del conmutador virtual de Hyper-V
+Radio Bluetooth
+RAS
+Razones de eliminación del adaptador de red virtual de Hyper-V
+Reautorización WFP
+Recursos compartidos de cliente de SMB
+Recursos compartidos de servidor SMB
+Red RemoteFX
+ReFS
+Registro de eventos
+Resumen de mantenimiento de máquinas virtuales de Hyper-V
+Retransmisión Teredo
+Seguimiento de eventos para Windows
+ServiceModelEndpoint 4.0.0.0
+ServiceModelService 4.0.0.0
+Servicepatrónperation 4.0.0.0
+Servicio de fax
+Servicio de integración de memoria dinámica de Hyper-V
+Servicio Hora de Windows
+Servicio HTTP
+Servidor SMB
+Servidor Teredo
+Sesión de seguimiento de eventos para Windows
+Sesión IPHTTPS
+Sesiones de servidor SMB
+Sincronización
+SynchronizationNuma
+Tabla de enrutamiento distribuido
+TCP de WinNAT
+Terminal Services
+Tiempo de ejecución de espacios WSP de administración de almacenamiento
+TransferRing XHCI
+UDP de WinNAT
+Unidad de trabajo
+Uso de EC de PacketDirect
+VFP Port Average Inbound Network Traffic
+VFP Port Average Outbound Network Traffic
+VFP Port Total Inbound Dropped Network Packets
+VFP Port Total Inbound Network Traffic
+VFP Port Total Outbound Dropped Network Packets
+VFP Port Total Outbound Network Traffic
+VFP QoS Queue Average Inbound Network Traffic
+VFP QoS Queue Average Outbound Network Traffic
+VFP QoS Queue Total Inbound Network Traffic
+VFP QoS Queue Total Outbound Network Traffic
+VM de Hyper-V Replica
+VRSS de adaptador de red virtual de Hyper-V
+WFP
+WFPv4
+WFPv6
+Windows Media Player Metadata
+WinNAT
+WorkflowServiceHost 4.0.0.0

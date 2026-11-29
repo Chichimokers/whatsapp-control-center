@@ -1,0 +1,8 @@
+﻿2026-11-27 17:08:48  === INICIO: pagefile D: 4096/8192 MB ===
+2026-11-27 17:08:49  Respaldo guardado: D:\Proyectos\wasapventa\Windows_Performance_Audit\original_configuration\pagefile_8gb_backup.json
+2026-11-27 17:08:49    Original: D:\pagefile.sys Initial=15360 Max=15360
+2026-11-27 17:08:49  Actualizada entrada D:\pagefile.sys
+2026-11-27 17:08:49  --- Estado tras el cambio ---
+2026-11-27 17:08:49    D:\pagefile.sys Initial=4096 Max=8192
+2026-11-27 17:08:49  CAMBIO CONFIGURADO. NO se ha reiniciado; sera efectivo tras el reinicio que autorices.
+2026-11-27 17:08:49  === FIN ===

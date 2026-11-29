@@ -1,0 +1,11 @@
+﻿{
+    "Captured":  "2026-11-26T14:07:00.0000000-04:00",
+    "AutomaticManagedPagefile":  true,
+    "PageFileSettings":  [
+        {
+            "Name":  "D:\\pagefile.sys",
+            "InitialSize":  15360,
+            "MaximumSize":  15360
+        }
+    ]
+}

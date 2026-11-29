@@ -1,0 +1,1 @@
+ALTER TABLE "JobAttempt" ADD COLUMN "runKey" TEXT;

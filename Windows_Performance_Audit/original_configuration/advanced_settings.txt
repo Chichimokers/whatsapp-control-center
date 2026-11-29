@@ -1,0 +1,86 @@
+=== GAME MODE ===
+
+GamepadDoublePressIntervalMs : 1
+PSPath                       : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\GameBar
+PSParentPath                 : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft
+PSChildName                  : GameBar
+PSDrive                      : HKCU
+PSProvider                   : Microsoft.PowerShell.Core\Registry
+
+=== HAGS ===
+
+HwSchMode                      : 
+PlatformSupportMiracast        : 1
+DxgKrnlVersion                 : 49156
+MinDxgKrnlVersion              : 20499
+TdrDebugMode                   : 3
+UnsupportedMonitorModesAllowed : 1
+PSPath                         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\GraphicsDrivers
+PSParentPath                   : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control
+PSChildName                    : GraphicsDrivers
+PSDrive                        : HKLM
+PSProvider                     : Microsoft.PowerShell.Core\Registry
+
+=== EFECTOS VISUALES ===
+
+VisualFXSetting : 3
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer
+PSChildName     : VisualEffects
+PSDrive         : HKCU
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+
+UserPreferencesMask : {158, 30, 7, 128…}
+DragFullWindows     : 1
+FontSmoothing       : 2
+
+=== MEMORIA / PAGEFILE ===
+
+ClearPageFileAtShutdown  : 0
+DisablePagingExecutive   : 0
+LargeSystemCache         : 0
+NonPagedPoolQuota        : 0
+NonPagedPoolSize         : 0
+PagedPoolQuota           : 0
+PagedPoolSize            : 0
+PagingFiles              : {?:\pagefile.sys}
+SecondLevelDataCache     : 0
+SessionPoolSize          : 4
+SessionViewSize          : 48
+SystemPages              : 0
+PhysicalAddressExtension : 1
+FeatureSettings          : 0
+PagefileUsage            : {127, 33, 0, 0…}
+ExistingPageFiles        : {\??\D:\pagefile.sys}
+PSPath                   : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+PSParentPath             : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager
+PSChildName              : Memory Management
+PSDrive                  : HKLM
+PSProvider               : Microsoft.PowerShell.Core\Registry
+
+=== WINDOWS UPDATE POLICIES ===
+[HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate]
+[HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU]
+[HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+
+ForceActiveDesktopOn   : 0
+NoActiveDesktop        : 1
+NoActiveDesktopChanges : 1
+NoRecentDocsHistory    : 0
+NoDriveTypeAutorun     : 158
+PSPath                 : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer
+PSParentPath           : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies
+PSChildName            : Explorer
+PSDrive                : HKLM
+PSProvider             : Microsoft.PowerShell.Core\Registry
+
+=== BACKGROUND APPS ===
+
+Migrated     : 4
+PSPath       : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications
+PSParentPath : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion
+PSChildName  : BackgroundAccessApplications
+PSDrive      : HKCU
+PSProvider   : Microsoft.PowerShell.Core\Registry
+

@@ -1,0 +1,24 @@
+=== FECHA: 2026-11-26 13:52:53 ===
+=== CONTADORES DE CPU (2 muestras, 1s) ===
+=== PROCESOS (CPU acumulado) ===
+
+Name               Id  CPU_s  WS_MB
+----               --  -----  -----
+OpenCode         7064 114,20 125,20
+vmware-vmx      12488 108,60 401,80
+OpenCode         1420  96,60 302,00
+zen              2016  93,60 742,50
+zen             16264  86,70 671,90
+simplewall      10768  58,80  33,00
+opencode-cli    16804  57,00 583,80
+zen              4260  48,60  93,90
+zen              3176  44,90 277,20
+audiodg         13840  27,50  18,90
+ts3client_win64  6860  27,40 120,10
+explorer        10752  25,50 146,90
+MSIAfterburner  10276  23,00  10,70
+IDMan            5648  19,20  36,80
+zen             18096  16,70 611,90
+
+=== TEMPERATURA TERMICA WMI ===
+No disponible: Acceso denegado 

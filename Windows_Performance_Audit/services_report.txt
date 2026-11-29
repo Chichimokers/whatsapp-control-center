@@ -1,0 +1,232 @@
+=== FECHA: 2026-11-26 13:58:26 ===
+=== SERVICIOS EN EJECUCION ===
+
+Name                               DisplayName                                                           StartType
+----                               -----------                                                           ---------
+Appinfo                            Información de la aplicación                                             Manual
+AppXSvc                            Servicio de implementación de AppX (AppXSVC)                             Manual
+AudioEndpointBuilder               Compilador de extremo de audio de Windows                             Automatic
+Audiosrv                           Audio de Windows                                                      Automatic
+BFE                                Motor de filtrado de base                                             Automatic
+BITS                               Servicio de transferencia inteligente en segundo plano (BITS)         Automatic
+Bonjour Service                    Servicio Bonjour                                                      Automatic
+BrokerInfrastructure               Servicio de infraestructura de tareas en segundo plano                Automatic
+camsvc                             Servicio Administrador de funcionalidad de acceso                        Manual
+cbdhsvc_bc58a                      cbdhsvc_bc58a                                                            Manual
+CDPSvc                             Servicio de plataforma de dispositivos conectados                     Automatic
+CDPUserSvc_bc58a                   CDPUserSvc_bc58a                                                      Automatic
+com.docker.service                 Docker Desktop Service                                                Automatic
+CoreMessagingRegistrar             CoreMessaging                                                         Automatic
+CryptSvc                           Servicios de cifrado                                                  Automatic
+DcomLaunch                         Iniciador de procesos de servidor DCOM                                Automatic
+DeviceAssociationService           Servicio de asociación de dispositivos                                Automatic
+Dhcp                               Cliente DHCP                                                          Automatic
+DiagTrack                          Experiencias del usuario y telemetría asociadas                       Automatic
+DispBrokerDesktopSvc               Mostrar el servicio de directivas                                     Automatic
+Dnscache                           Cliente DNS                                                           Automatic
+DoSvc                              Optimización de distribución                                          Automatic
+DPS                                Servicio de directivas de diagnóstico                                 Automatic
+DusmSvc                            Uso de datos                                                          Automatic
+EFS                                Sistema de cifrado de archivos (EFS)                                     Manual
+ekrn                               ESET Service                                                          Automatic
+EventLog                           Registro de eventos de Windows                                        Automatic
+EventSystem                        Sistema de eventos COM+                                               Automatic
+Everything (1.5a)                  Everything (1.5a)                                                     Automatic
+FontCache                          Servicio de caché de fuentes de Windows                               Automatic
+FontCache3.0.0.0                   Windows Presentation Foundation Font Cache 3.0.0.0                       Manual
+hidserv                            Servicio de dispositivo de interfaz humana                               Manual
+hns                                Servicio de red de host                                                  Manual
+HTTPDebuggerPro                    HTTP Debugger Pro                                                     Automatic
+HvHost                             Servicio de host HV                                                      Manual
+igccservice                        Intel(R) Graphics Command Center Service                              Automatic
+IKEEXT                             Módulos de creación de claves de IPsec para IKE y AuthIP              Automatic
+InstallService                     Servicio de instalación de Microsoft Store                               Manual
+Intel(R) PROSet Monitoring Service Intel(R) PROSet Monitoring Service                                    Automatic
+iphlpsvc                           Aplicación auxiliar IP                                                Automatic
+jhi_service                        Intel(R) Dynamic Application Loader Host Interface Service            Automatic
+KeyIso                             Aislamiento de claves CNG                                                Manual
+LanmanServer                       Servidor                                                              Automatic
+LanmanWorkstation                  Estación de trabajo                                                   Automatic
+lmhosts                            Aplicación auxiliar de NetBIOS sobre TCP/IP                              Manual
+LMS                                Intel(R) Management and Security Application Local Management Service Automatic
+LSM                                Administrador de sesión local                                         Automatic
+mpssvc                             Firewall de Windows Defender                                          Automatic
+NativePushService                  Wondershare Native Push Service                                       Automatic
+NcbService                         Agente de conexión de red                                                Manual
+netprofm                           Servicio de lista de redes                                               Manual
+NetSetupSvc                        Servicio de configuración de red                                         Manual
+NlaSvc                             Reconoc. ubicación de red                                             Automatic
+nsi                                Servicio Interfaz de almacenamiento en red                            Automatic
+nsmService                         NetSetMan Service                                                     Automatic
+nvagent                            Servicio de virtualización de red                                        Manual
+NvContainerLocalSystem             NVIDIA LocalSystem Container                                          Automatic
+NVDisplay.ContainerLocalSystem     NVIDIA Display Container LS                                           Automatic
+OneSyncSvc_bc58a                   OneSyncSvc_bc58a                                                      Automatic
+PcaSvc                             Servicio Asistente para la compatibilidad de programas                   Manual
+PlugPlay                           Plug and Play                                                            Manual
+PnkBstrA                           PnkBstrA                                                              Automatic
+PolicyAgent                        Agente de directiva IPsec                                                Manual
+Power                              Energía                                                               Automatic
+PrivateInternetAccessService       Private Internet Access Service                                       Automatic
+ProfSvc                            Servicio de perfil de usuario                                         Automatic
+RasMan                             Administrador de conexiones de acceso remoto                          Automatic
+RmSvc                              Servicio de administración de radio                                      Manual
+RpcEptMapper                       Asignador de extremos de RPC                                          Automatic
+RpcLocator                         Ubicador de llamada a procedimiento remoto (RPC)                      Automatic
+RpcSs                              Llamada a procedimiento remoto (RPC)                                  Automatic
+RtkAudioUniversalService           Realtek Audio Universal Service                                       Automatic
+SamSs                              Administrador de cuentas de seguridad                                 Automatic
+Schedule                           Programador de tareas                                                 Automatic
+SecurityHealthService              Servicio Seguridad de Windows                                            Manual
+SENS                               Servicio de notificación de eventos de sistema                        Automatic
+SharedAccess                       Conexión compartida a Internet (ICS)                                     Manual
+ShellHWDetection                   Detección de hardware shell                                           Automatic
+smphost                            SMP de Espacios de almacenamiento de Microsoft                           Manual
+Spooler                            Cola de impresión                                                     Automatic
+sppsvc                             Protección de software                                                Automatic
+SQLWriter                          SQL Server VSS Writer                                                 Automatic
+SSDPSRV                            Detección SSDP                                                           Manual
+SstpSvc                            Servicio de protocolo de túnel de sockets seguros                        Manual
+StateRepository                    Servicio de repositorio de estado                                        Manual
+stisvc                             Adquisición de imágenes de Windows (WIA)                              Automatic
+StorSvc                            Servicio de almacenamiento                                            Automatic
+SysMain                            SysMain                                                               Automatic
+SystemEventsBroker                 Agente de eventos del sistema                                         Automatic
+TabletInputService                 Servicio de Panel de escritura a mano y teclado táctil                   Manual
+TapiSrv                            Telefonía                                                                Manual
+TeamViewer                         TeamViewer                                                            Automatic
+TeraCopyService.exe                TeraCopy Service                                                      Automatic
+Themes                             Temas                                                                 Automatic
+TimeBrokerSvc                      Agente de eventos de tiempo                                              Manual
+TokenBroker                        Administrador de cuentas web                                             Manual
+TrkWks                             Cliente de seguimiento de vínculos distribuidos                       Automatic
+UltraViewService                   UltraViewer Service                                                   Automatic
+UserManager                        Administrador de usuarios                                             Automatic
+UsoSvc                             Servicio orquestador de actualizaciones                               Automatic
+VaultSvc                           Administrador de credenciales                                            Manual
+VMAuthdService                     VMware Authorization Service                                          Automatic
+vmcompute                          Servicio de proceso de host de Hyper-V                                   Manual
+vmms                               Administración de máquinas virtuales de Hyper-V                       Automatic
+VMUSBArbService                    VMware USB Arbitration Service                                        Automatic
+Wcmsvc                             Administrador de conexiones de Windows                                Automatic
+WdiServiceHost                     Host del servicio de diagnóstico                                         Manual
+WdiSystemHost                      Host de sistema de diagnóstico                                           Manual
+WinHttpAutoProxySvc                Servicio de detección automática de proxy web WinHTTP                    Manual
+Winmgmt                            Instrumental de administración de Windows                             Automatic
+WlanSvc                            Configuración automática de WLAN                                      Automatic
+wlidsvc                            Ayudante para el inicio de sesión de cuenta Microsoft                    Manual
+wmiApSrv                           Adaptador de rendimiento de WMI                                       Automatic
+WpnService                         Servicio del sistema de notificaciones de inserción de Windows        Automatic
+WpnUserService_bc58a               WpnUserService_bc58a                                                  Automatic
+wscsvc                             Centro de seguridad                                                   Automatic
+WSearch                            Windows Search                                                        Automatic
+wuauserv                           Windows Update                                                           Manual
+XTU3SERVICE                        XTUOCDriverService                                                    Automatic
+
+=== SERVICIOS AUTOMATICOS DETENIDOS ===
+
+Name                                     DisplayName
+----                                     -----------
+cplspcon                                 Intel(R) Content Protection HDCP Service
+edgeupdate                               Microsoft Edge Update Service (edgeupdate)
+GoogleUpdaterInternalService159.0.8140.0 Servicio interno de la herramienta de actualización de Google (GoogleUpdaterIn…
+GoogleUpdaterService159.0.8140.0         Servicio de herramienta de actualización de Google (GoogleUpdaterService159.0.…
+gpsvc                                    Cliente de directiva de grupo
+igfxCUIService2.0.0.0                    Intel(R) HD Graphics Control Panel Service
+MapsBroker                               Administrador de mapas descargados
+MEmuSVC                                  MEmuSVC
+
+=== INICIO (Win32_StartupCommand) ===
+
+Name                                                     Command
+----                                                     -------                                                        
+inciar ts                                                inciar ts.vbs                                                  
+inciar veroni                                            inciar veroni.vbs                                              
+Inciar VM                                                Inciar VM.vbs                                                  
+Docker Desktop                                           C:\Program Files\Docker\Docker\Docker Desktop.exe -Autostart   
+Discord                                                  "C:\Users\erne\AppData\Local\Discord\Update.exe" --processStar…
+Iriun webcam                                             "C:\Program Files (x86)\Iriun Webcam\webcam.exe" --tray        
+IDMan                                                    C:\Program Files (x86)\Internet Download Manager\IDMan.exe /on…
+AudioRelay                                               "C:\Program Files (x86)\AudioRelay\AudioRelay.exe" --minimized 
+RiotClient                                               D:\Juegos\Lol\Riot Games\Riot Client\RiotClientServices.exe --…
+ZeroTierUI                                               C:\Program Files (x86)\ZeroTier\One\zerotier_desktop_ui.exe    
+ChatGamer                                                "D:\Proyectos\chatgamer\publish\ChatGamer.exe"                 
+MicrosoftEdgeAutoLaunch_53A60A01DC1FFF5D79FAC94A31E3670E "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"…
+IDM trial reset                                          "D:\Programas\IDM.Trial.Reset.v1.0.0\IDM Trial Reset.exe" /tri…
+TeamSpeak 3 Client                                       "C:\Program Files\TeamSpeak 3 Client\ts3client_win64.exe"      
+TC UP Capture                                            "C:\Program Files\TC UP\MEDIA\Tools\TCUPCapture\TCUPCapture.ex…
+simplewall                                               "C:\Program Files\simplewall\simplewall.exe" -minimized        
+RobloxPlayerBeta                                         "C:\Users\erne\AppData\Local\Roblox\Versions\version-2c6fd5e09…
+SPDriverInstall                                          C:\Program Files\MediaTek\SP Driver\SPDriverInstall            
+SecurityHealth                                           %windir%\system32\SecurityHealthSystray.exe                    
+RtkAudUService                                           "C:\Windows\System32\DriverStore\FileRepository\realtekservice…
+egui                                                     "C:\Program Files\ESET\ESET NOD32 Antivirus\egui.exe" /hide /w…
+Everything 1.5a                                          "C:\Program Files\Everything 1.5a\Everything64.exe" -startup   
+
+=== RUN KEYS ===
+[HKCU:\Software\Microsoft\Windows\CurrentVersion\Run]
+
+Docker Desktop                                           : C:\Program Files\Docker\Docker\Docker Desktop.exe -Autostart
+Discord                                                  : "C:\Users\erne\AppData\Local\Discord\Update.exe" --processStart Discord.exe
+Iriun webcam                                             : "C:\Program Files (x86)\Iriun Webcam\webcam.exe" --tray
+IDMan                                                    : C:\Program Files (x86)\Internet Download Manager\IDMan.exe /onboot
+AudioRelay                                               : "C:\Program Files (x86)\AudioRelay\AudioRelay.exe" --minimized
+RiotClient                                               : D:\Juegos\Lol\Riot Games\Riot Client\RiotClientServices.exe --launch-background-mode
+ZeroTierUI                                               : C:\Program Files (x86)\ZeroTier\One\zerotier_desktop_ui.exe
+ChatGamer                                                : "D:\Proyectos\chatgamer\publish\ChatGamer.exe"
+MicrosoftEdgeAutoLaunch_53A60A01DC1FFF5D79FAC94A31E3670E : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --win-session-start
+IDM trial reset                                          : "D:\Programas\IDM.Trial.Reset.v1.0.0\IDM Trial Reset.exe" /trial
+TeamSpeak 3 Client                                       : "C:\Program Files\TeamSpeak 3 Client\ts3client_win64.exe"
+TC UP Capture                                            : "C:\Program Files\TC UP\MEDIA\Tools\TCUPCapture\TCUPCapture.exe" /AUTORUN /HIDE
+simplewall                                               : "C:\Program Files\simplewall\simplewall.exe" -minimized
+RobloxPlayerBeta                                         : "C:\Users\erne\AppData\Local\Roblox\Versions\version-2c6fd5e09aaf4cfa\RobloxPlayerBeta.exe" --launch-to-tray
+PSPath                                                   : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+PSParentPath                                             : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion
+PSChildName                                              : Run
+PSDrive                                                  : HKCU
+PSProvider                                               : Microsoft.PowerShell.Core\Registry
+
+
+[HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run]
+
+SecurityHealth  : C:\Windows\system32\SecurityHealthSystray.exe
+RtkAudUService  : "C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_550508a90a3c9a47\RtkAudUService64.exe" -background
+egui            : "C:\Program Files\ESET\ESET NOD32 Antivirus\egui.exe" /hide /waitservice
+Everything 1.5a : "C:\Program Files\Everything 1.5a\Everything64.exe" -startup
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion
+PSChildName     : Run
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+
+[HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Run]
+
+Adobe CCXProcess               : C:\Program Files (x86)\Adobe\Adobe Creative Cloud Experience\CCXProcess.exe
+SunJavaUpdateSched             : "C:\Program Files (x86)\Common Files\Java\Java Update\jusched.exe"
+vmware-tray.exe                : "C:\Program Files (x86)\VMware\VMware Workstation\vmware-tray.exe"
+MyPublicWiFi                   : C:\Program Files (x86)\MyPublicWiFi\MyPublicWiFi.exe
+NetSetMan                      : "C:\Program Files (x86)\NetSetMan\netsetman.exe" -h
+Wondershare Helper Compact.exe : C:\Program Files (x86)\Common Files\Wondershare\Wondershare Helper Compact\WSHelper.exe
+PSPath                         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Run
+PSParentPath                   : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion
+PSChildName                    : Run
+PSDrive                        : HKLM
+PSProvider                     : Microsoft.PowerShell.Core\Registry
+
+
+=== TAREAS PROGRAMADAS NO MICROSOFT ===
+
+TaskName                                                     TaskPath        State
+--------                                                     --------        -----
+Core Temp Autostart erne                                     \               Ready
+Hermes_Gateway                                               \               Ready
+NVIDIA App SelfUpdate_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8} \               Ready
+WpsExternal_erne_interval                                    \               Ready
+WpsUpdateLogonTask_erne                                      \               Ready
+WpsUpdateTask_erne                                           \               Ready
+RunPlatformExperienceHelper_Daily                            \GoogleUserPEH\ Ready
+RunPlatformExperienceHelper_Metrics                          \GoogleUserPEH\ Ready
+Zen Default Browser Agent F0DC299D809B9700                   \Mozilla\       Ready
+Ubisoft Connect Background Update                            \Ubisoft\       Ready
+

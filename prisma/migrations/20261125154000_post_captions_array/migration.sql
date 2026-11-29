@@ -1,0 +1,1 @@
+ALTER TABLE "Post" ADD COLUMN "captions" TEXT NOT NULL DEFAULT '[]';

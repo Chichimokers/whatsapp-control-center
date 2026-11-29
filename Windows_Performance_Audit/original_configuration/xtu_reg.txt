@@ -1,0 +1,20 @@
+[HKCU:\SOFTWARE\Intel\XTU]
+
+[HKLM:\SYSTEM\CurrentControlSet\Services\XTU3SERVICE]
+
+Type         : 16
+Start        : 2
+ErrorControl : 1
+ImagePath    : C:\Windows\SysWOW64\XtuService.exe
+DisplayName  : @oem40.inf,%OCServiceName%;XTUOCDriverService
+ObjectName   : LocalSystem
+Description  : @oem40.inf,%OCServiceDesc%;Intel(R) Overclocking Component Service
+Owners       : {oem40.inf}
+Group        : 
+PSPath       : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\XTU3SERVICE
+PSParentPath : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services
+PSChildName  : XTU3SERVICE
+PSDrive      : HKLM
+PSProvider   : Microsoft.PowerShell.Core\Registry
+
+

@@ -1,0 +1,90 @@
+﻿{
+    "Captured":  "2026-11-26T14:30:28.4893941-04:00",
+    "Services":  [
+                     {
+                         "Name":  "DiagTrack",
+                         "Status":  "Running",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "Experiencias del usuario y telemetría asociadas"
+                     },
+                     {
+                         "Name":  "GoogleUpdaterInternalService159.0.8140.0",
+                         "Status":  "Stopped",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "Servicio interno de la herramienta de actualización de Google (GoogleUpdaterInternalService159.0.8140.0)"
+                     },
+                     {
+                         "Name":  "GoogleUpdaterService159.0.8140.0",
+                         "Status":  "Stopped",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "Servicio de herramienta de actualización de Google (GoogleUpdaterService159.0.8140.0)"
+                     },
+                     {
+                         "Name":  "edgeupdate",
+                         "Status":  "Stopped",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "Microsoft Edge Update Service (edgeupdate)"
+                     },
+                     {
+                         "Name":  "edgeupdatem",
+                         "Status":  "Stopped",
+                         "StartType":  "Manual",
+                         "DisplayName":  "Microsoft Edge Update Service (edgeupdatem)"
+                     },
+                     {
+                         "Name":  "PrivateInternetAccessService",
+                         "Status":  "Running",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "Private Internet Access Service"
+                     },
+                     {
+                         "Name":  "TeamViewer",
+                         "Status":  "Running",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "TeamViewer"
+                     },
+                     {
+                         "Name":  "UltraViewService",
+                         "Status":  "Running",
+                         "StartType":  "Automatic",
+                         "DisplayName":  "UltraViewer Service"
+                     }
+                 ],
+    "Tasks":  [
+                  {
+                      "TaskName":  "WpsExternal_erne_interval",
+                      "TaskPath":  "\\",
+                      "State":  "Ready",
+                      "Enabled":  true
+                  },
+                  {
+                      "TaskName":  "WpsUpdateLogonTask_erne",
+                      "TaskPath":  "\\",
+                      "State":  "Ready",
+                      "Enabled":  true
+                  },
+                  {
+                      "TaskName":  "WpsUpdateTask_erne",
+                      "TaskPath":  "\\",
+                      "State":  "Ready",
+                      "Enabled":  true
+                  }
+              ],
+    "RunValues":  [
+                      {
+                          "Path":  "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+                          "Name":  "MicrosoftEdgeAutoLaunch_53A60A01DC1FFF5D79FAC94A31E3670E",
+                          "Value":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start"
+                      },
+                      {
+                          "Path":  "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+                          "Name":  "Adobe CCXProcess",
+                          "Value":  "C:\\Program Files (x86)\\Adobe\\Adobe Creative Cloud Experience\\CCXProcess.exe"
+                      },
+                      {
+                          "Path":  "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+                          "Name":  "SunJavaUpdateSched",
+                          "Value":  "\"C:\\Program Files (x86)\\Common Files\\Java\\Java Update\\jusched.exe\""
+                      }
+                  ]
+}

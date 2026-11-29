@@ -1,0 +1,88 @@
+=== FECHA: 2026-11-26 13:51:48 ===
+=== SISTEMA OPERATIVO ===
+
+Caption        : Microsoft Windows 10 Pro
+Version        : 10.0.19045
+BuildNumber    : 19045
+OSArchitecture : 64 bits
+ProductType    : 1
+LastBootUpTime : 26/11/2026 13:25:46
+
+=== CPU ===
+
+Name                      : 11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz
+Manufacturer              : GenuineIntel
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+MaxClockSpeed             : 2496
+CurrentClockSpeed         : 2496
+L2CacheSize               : 4096
+L3CacheSize               : 16384
+SocketDesignation         : U3E1
+ProcessorId               : BFEBFBFF000A0671
+Stepping                  : 
+Revision                  : 
+
+=== PLACA / BIOS ===
+
+Manufacturer : Micro-Star International Co., Ltd.
+Product      : H510M-A PRO (MS-7D22)
+Version      : 1.0
+
+
+Manufacturer      : American Megatrends International, LLC.
+SMBIOSBIOSVersion : 3.40
+ReleaseDate       : 27/06/2021 20:00:00
+Version           : ALASKA - 1072009
+
+=== GPU (WMI) ===
+
+Name                        : NVIDIA GeForce GTX 1070 Ti
+DriverVersion               : 32.0.15.8253
+DriverDate                  : 14/04/2026 20:00:00
+AdapterRAM                  : 4293918720
+CurrentHorizontalResolution : 1360
+CurrentVerticalResolution   : 768
+CurrentRefreshRate          : 59
+VideoProcessor              : NVIDIA GeForce GTX 1070 Ti
+PNPDeviceID                 : PCI\VEN_10DE&DEV_1B82&SUBSYS_C3001462&REV_A1\4&22AF55FA&0&0008
+
+=== RAM ===
+
+Manufacturer              : Micro-Star International Co., Ltd.
+Model                     : MS-7D22
+TotalPhysicalMemory       : 17053077504
+NumberOfLogicalProcessors : 16
+HypervisorPresent         : True
+
+
+Manufacturer      PartNumber              Capacity Speed ConfiguredClockSpeed DeviceLocator              FormFactor
+------------      ----------              -------- ----- -------------------- -------------              ----------
+A-DATA Technology                      17179869184  3200                 3200 Controller0-ChannelB-DIMM0          8
+
+=== DISCOS ===
+
+FriendlyName           MediaType            Size HealthStatus OperationalStatus BusType SpindleSpeed
+------------           ---------            ---- ------------ ----------------- ------- ------------
+FUJITSU MHY2200BH      Unspecified  200049647616 Healthy      OK                SATA               0
+ST500LT012-1DG142      HDD          500107862016 Healthy      OK                SATA         Unknown
+Patriot M.2 P300 512GB SSD          512110190592 Healthy      OK                NVMe               0
+ST2000DM 001-1CH164    Unspecified 2000398934016 Healthy      OK                USB                0
+
+
+Number FriendlyName           PartitionStyle OperationalStatus HealthStatus BusType
+------ ------------           -------------- ----------------- ------------ -------
+     0 ST500LT012-1DG142      GPT            Online            Healthy      SATA
+     1 FUJITSU MHY2200BH      MBR            Online            Healthy      SATA
+     2 Patriot M.2 P300 512GB GPT            Online            Healthy      NVMe
+     3 ST2000DM 001-1CH164    MBR            Online            Healthy      USB
+
+
+DriveLetter FileSystemLabel FileSystem DriveType SizeRemaining          Size
+----------- --------------- ---------- --------- -------------          ----
+          C                 NTFS       Fixed       25293684736  511415160832
+          D Nuevo vol       NTFS       Fixed       31214751744  500105736192
+                            NTFS       Fixed          88555520     569372672
+          E Adriancito      NTFS       Fixed       71493550080  200047001600
+          H ERNESTICO       NTFS       Fixed      153439518720 2000395972608
+

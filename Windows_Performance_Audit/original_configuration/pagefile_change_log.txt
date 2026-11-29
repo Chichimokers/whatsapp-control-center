@@ -1,0 +1,12 @@
+﻿2026-11-26 14:43:17  === INICIO: mover pagefile a C: (NVMe) ===
+2026-11-26 14:43:17  Respaldo guardado en: D:\Proyectos\wasapventa\Windows_Performance_Audit\original_configuration\pagefile_backup.json
+2026-11-26 14:43:17    AutomaticManagedPagefile original: True
+2026-11-26 14:43:17  AutomaticManagedPagefile = False
+2026-11-26 19:15:46  RESTAURACION: === INICIO: restaurar configuracion original de pagefile ===
+2026-11-26 19:15:46  RESTAURACION: Eliminado ajuste actual: C:\pagefile.sys
+2026-11-26 19:15:46  RESTAURACION: AutomaticManagedPagefile restaurado a: True
+2026-11-26 19:15:47  RESTAURACION: Recreado ajuste original: D:\pagefile.sys Initial=15360 Max=15360
+2026-11-26 19:15:47  RESTAURACION: Estado final AutomaticManagedPagefile: False
+2026-11-26 19:15:47  RESTAURACION:   Ajuste final: D:\pagefile.sys Initial=15360 Max=15360
+2026-11-26 19:15:47  RESTAURACION: RESTAURACION CONFIGURADA. Puede requerir reinicio para ser efectiva.
+2026-11-26 19:15:47  RESTAURACION: === FIN ===

@@ -1,0 +1,394 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("WACC_DATABASE_URL")
+}
+
+model Group {
+  jid           String   @id
+  subject       String
+  participants  Int      @default(0)
+  description   String?
+  customName    String?
+  isFavorite    Boolean  @default(false)
+  syncedAt      DateTime @default(now())
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  lists         GroupListMember[]
+  recipients    PostRecipient[]
+  history       HistoryEntry[]
+  publications  Publication[]
+}
+
+model GroupList {
+  id    String @id @default(cuid())
+  name  String @unique
+  color String?
+  groups GroupListMember[]
+}
+
+model GroupListMember {
+  id       String @id @default(cuid())
+  listId   String
+  groupJid String
+  list     GroupList @relation(fields: [listId], references: [id], onDelete: Cascade)
+  group    Group     @relation(fields: [groupJid], references: [jid], onDelete: Cascade)
+  @@unique([listId, groupJid])
+}
+
+model Folder {
+  id     String       @id @default(cuid())
+  name   String       @unique
+  assets MediaAsset[]
+}
+
+model Collection {
+  id     String       @id @default(cuid())
+  name   String       @unique
+  description String?
+  assets MediaAsset[]
+}
+
+model MediaAsset {
+  id           String      @id @default(cuid())
+  sha256       String      @unique
+  name         String
+  originalName String
+  relPath      String
+  kind         String      // image | video
+  mimeType     String
+  size         Int
+  width        Int?
+  height       Int?
+  durationMs   Int?
+  caption      String?
+  tags         String      @default("[]")
+  folderId     String?
+  collectionId String?
+  createdAt    DateTime    @default(now())
+  folder       Folder?     @relation(fields: [folderId], references: [id], onDelete: SetNull)
+  collection   Collection? @relation(fields: [collectionId], references: [id], onDelete: SetNull)
+  campaignItems CampaignItem[]
+  productLinks  ProductMedia[]
+  publications  Publication[]
+}
+
+model CaptionTemplate {
+  id        String   @id @default(cuid())
+  text      String
+  createdAt DateTime @default(now())
+}
+
+model Post {
+  id             String          @id @default(cuid())
+  kind           String          // group_media | status_image | status_video | status_text
+  caption        String?
+  captions       String          @default("[]")
+  mediaIds       String          @default("[]")
+  groupJids      String          @default("[]")
+  status         String          @default("pending") // pending|processing|sent|failed|cancelled
+  mode           String          @default("immediate") // immediate|scheduled
+  scheduledAt    DateTime?
+  frequency      String          @default("once") // once|daily|weekly|custom|cron
+  daysOfWeek     String          @default("[]")
+  timesOfDay     String          @default("[]")
+  cronExpression String?
+  enabled        Boolean         @default(true)
+  recoveryPolicy String          @default("skip") // skip|run_once|run_all
+  campaignId     String?
+  dedupeKey      String?         @unique
+  attempts       Int             @default(0)
+  lastError      String?
+  nextRunAt      DateTime?
+  lastRunAt      DateTime?
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  campaign       Campaign?       @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+  recipients     PostRecipient[]
+  history        HistoryEntry[]
+}
+
+model PostRecipient {
+  id        String   @id @default(cuid())
+  postId    String
+  groupJid  String?
+  mediaId   String?
+  kind      String
+  status    String   @default("pending") // pending|processing|sent|failed|cancelled
+  messageId String?
+  error     String?
+  attempts  Int      @default(0)
+  sentAt    DateTime?
+  createdAt DateTime @default(now())
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  group     Group?   @relation(fields: [groupJid], references: [jid], onDelete: SetNull)
+}
+
+model Campaign {
+  id              String         @id @default(cuid())
+  name            String
+  description     String?
+  kind            String         @default("group_media")
+  status          String         @default("draft") // draft|active|paused|completed
+  groupJids       String         @default("[]")
+  frequency       String         @default("once")
+  daysOfWeek      String         @default("[]")
+  timesOfDay      String         @default("[]")
+  cronExpression  String?
+  startAt         DateTime?
+  endAt           DateTime?
+  intervalMs      Int            @default(5000)
+  batchSize       Int            @default(1)
+  requireConfirmation Boolean    @default(true)
+  confirmedAt     DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+  items           CampaignItem[]
+  posts           Post[]
+  history         HistoryEntry[]
+  publications    Publication[]
+}
+
+model CampaignItem {
+  id         String   @id @default(cuid())
+  campaignId String
+  mediaId    String?
+  caption    String?
+  orderIndex Int      @default(0)
+  campaign   Campaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+  media      MediaAsset? @relation(fields: [mediaId], references: [id], onDelete: SetNull)
+}
+
+model Job {
+  id          String    @id @default(cuid())
+  type        String
+  payload     String
+  status      String    @default("queued") // queued|running|done|failed|cancelled
+  runAt       DateTime  @default(now())
+  lockedAt    DateTime?
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(3)
+  dedupeKey   String?   @unique
+  lastError   String?
+  priority    Int       @default(0)
+  campaignId  String?
+  postId      String?
+  createdAt   DateTime  @default(now())
+  finishedAt  DateTime?
+}
+
+model HistoryEntry {
+  id         String   @id @default(cuid())
+  at         DateTime @default(now())
+  kind       String
+  recipient  String?
+  groupJid   String?
+  fileName   String?
+  caption    String?
+  result     String   // sent|failed|pending|processing|cancelled
+  error      String?
+  messageId  String?
+  durationMs Int?
+  campaignId String?
+  postId     String?
+  campaign   Campaign? @relation(fields: [campaignId], references: [id], onDelete: SetNull)
+  post       Post?     @relation(fields: [postId], references: [id], onDelete: SetNull)
+  group      Group?    @relation(fields: [groupJid], references: [jid], onDelete: SetNull)
+}
+
+model Setting {
+  key   String @id
+  value String @default("{}")
+}
+
+model ProcessedSlot {
+  id     String   @id @default(cuid())
+  jobKey String   @unique
+  at     DateTime @default(now())
+}
+
+model Product {
+  id              String            @id @default(cuid())
+  name            String
+  identifier      String            @unique
+  description     String?
+  category        String?
+  price           Float?
+  currency        String            @default("USD")
+  availability    String            @default("unknown")
+  features        String            @default("[]")
+  specifications  String            @default("[]")
+  variants        String            @default("[]")
+  warranty        String?
+  commercialTerms String?
+  delivery        String?
+  payment         String?
+  additional      String?
+  keywords        String            @default("[]")
+  active          Boolean           @default(true)
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  media           ProductMedia[]
+  faqs            ProductFaq[]
+  documents       ProductDocument[]
+  publications    Publication[]
+  conversations   AiConversation[]
+}
+
+model ProductMedia {
+  id        String  @id @default(cuid())
+  productId String
+  mediaId   String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  media     MediaAsset @relation(fields: [mediaId], references: [id], onDelete: Cascade)
+  @@unique([productId, mediaId])
+}
+
+model ProductFaq {
+  id         String  @id @default(cuid())
+  productId  String
+  question   String
+  answer     String
+  orderIndex Int     @default(0)
+  product    Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+}
+
+model ProductDocument {
+  id        String  @id @default(cuid())
+  productId String
+  name      String
+  kind      String
+  content   String
+  filePath  String?
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+}
+
+model Publication {
+  id                String    @id @default(cuid())
+  waMessageId       String?   @unique
+  campaignId        String?
+  productId         String?
+  mediaId           String?
+  kind              String
+  groupJid          String?
+  caption           String?
+  publishedAt       DateTime  @default(now())
+  status            String    @default("sent")
+  context           String    @default("{}")
+  serviceWindowUntil DateTime?
+  agentEnabled      Boolean   @default(true)
+  campaign          Campaign? @relation(fields: [campaignId], references: [id], onDelete: SetNull)
+  product           Product?  @relation(fields: [productId], references: [id], onDelete: SetNull)
+  media             MediaAsset? @relation(fields: [mediaId], references: [id], onDelete: SetNull)
+  group             Group?    @relation(fields: [groupJid], references: [jid], onDelete: SetNull)
+  conversations     AiConversation[]
+}
+
+model AiConversation {
+  id            String      @id @default(cuid())
+  jid           String      @unique
+  kind          String      @default("dm")
+  mode          String      @default("ai")
+  agentEnabled  Boolean     @default(true)
+  productId       String?
+  publicationId   String?
+  pendingAction   String?
+  pendingProductId String?
+  expiresAt       DateTime?
+  messageCount  Int         @default(0)
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  product       Product?    @relation(fields: [productId], references: [id], onDelete: SetNull)
+  publication   Publication? @relation(fields: [publicationId], references: [id], onDelete: SetNull)
+  messages      AiMessage[]
+  handoffs      AiHandoff[]
+}
+
+model AiMessage {
+  id            String   @id @default(cuid())
+  conversationId String
+  waMessageId   String   @unique
+  role          String
+  text          String
+  productId     String?
+  publicationId String?
+  decision      String?
+  createdAt     DateTime @default(now())
+  conversation  AiConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+}
+
+model AiDecision {
+  id           String   @id @default(cuid())
+  waMessageId  String   @unique
+  jid          String
+  reason       String
+  detail       String?
+  candidate    String?
+  createdAt    DateTime @default(now())
+}
+
+model AiHandoff {
+  id             String   @id @default(cuid())
+  conversationId String
+  jid            String
+  reason         String
+  resolved       Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  resolvedAt     DateTime?
+  conversation   AiConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+}
+
+model AiRule {
+  id                      String  @id @default(cuid())
+  name                    String
+  kind                    String  @default("dm")
+  enabled                 Boolean @default(true)
+  requireMention          Boolean @default(false)
+  requireCommercialRelation Boolean @default(true)
+  requireStatusReference  Boolean @default(false)
+  agentEnabled            Boolean @default(true)
+  priority                Int     @default(0)
+}
+
+model AiVisionProposal {
+  id         String   @id @default(cuid())
+  productId  String?
+  mediaId    String?
+  proposal   String
+  confirmed  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model JobAttempt {
+  id           String   @id @default(cuid())
+  postId       String?
+  recipientId  String?
+  jobId        String?
+  runKey       String?  // identificador del hueco/ejecución del cron
+  source       String   @default("manual") // cron|manual|retry|schedule
+  action       String   // cron_slot_enqueued|job_started|job_done|job_failed|send_success|send_failed|send_skipped
+  status       String   @default("info") // info|success|failed
+  groupJid     String?
+  mediaId      String?
+  messageId    String?
+  error        String?
+  durationMs   Int?
+  detail       String?
+  at           DateTime @default(now())
+}
+
+model AiUsageLog {
+  id               String   @id @default(cuid())
+  at               DateTime @default(now())
+  operation        String
+  model            String
+  promptTokens     Int?
+  completionTokens Int?
+  totalTokens      Int?
+  latencyMs        Int
+  ok               Boolean
+  error            String?
+}

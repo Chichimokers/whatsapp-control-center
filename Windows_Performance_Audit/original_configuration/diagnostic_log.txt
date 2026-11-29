@@ -1,0 +1,79 @@
+=== REGISTRO DE DIAGNOSTICO (FASE A) - SOLO LECTURA ===
+Fecha: 2026-11-26 13:49 - 14:05
+Equipo: ernesticopc | Usuario: erne
+
+--- Prueba de frecuencia de CPU #1 (2 procesos, ~7 s) ---
+Processor Frequency = 2496 MHz
+% de frecuencia maxima = 100
+Marcas de limite de rendimiento = 0
+Utilizacion del procesador = 36.34 - 37.09 %
+Estado de detencion = 0
+
+--- Prueba de frecuencia de CPU #2 (4 procesos, ~13 s) ---
+Processor Frequency = 2496 MHz (todas las muestras)
+% de frecuencia maxima = 100
+Marcas de limite de rendimiento = 0
+Utilizacion del procesador = 59.9 - 79 %
+
+--- Prueba de frecuencia de CPU #3 (4 procesos, ~8 s) + WMI ---
+Win32_Processor.CurrentClockSpeed = 2496
+Win32_Processor.MaxClockSpeed = 2496
+Contador \Informacion del procesador(0,_total)\Frecuencia del procesador = 2496
+Marcas de limite de rendimiento = 0
+Utilizacion del procesador = 62.81 - 72.2 %
+
+Conclusion: ninguna de las tres mediciones supera la frecuencia base de 2496 MHz
+bajo carga. Windows no muestra limitaciones de energia/termicas (flags=0).
+
+--- Ajustes ocultos del plan activo (powercfg /qh) ---
+CPMINCORES (core parking min) = 0x64 (100%) AC/DC -> sin estacionamiento
+CPMAXCORES (core parking max) = 0x64 (100%) AC/DC
+PROCFREQMAX (tope de frecuencia) = 0 (sin tope) AC/DC
+PERFBOOSTMODE = 0x2 (Agresivo) AC/DC
+THROTTLING = 0x2 (Automatico) AC/DC
+PERFEPP = 0 (maximo rendimiento)
+PROCTHROTTLEMIN = 100% AC / 5% DC
+PROCTHROTTLEMAX = 100% AC/DC
+SYSCOOLPOL = Activo AC/DC
+ASPM PCIe = Desactivado AC/DC
+USB selective suspend = Habilitado AC/DC
+Disk idle = 1200 s (20 min) AC/DC
+Sleep after = 0 (nunca) AC/DC
+
+--- GPUs / Afterburner ---
+nvidia-smi: P8, 139 MHz core / 405 MHz memoria en reposo, 31 C, 19 W / 180 W
+Max clocks: 1911 MHz core / 4004 MHz memoria
+PCIe: Gen3 x16 (maximo soportado por la GPU), host Gen4
+MSI Afterburner profile GTX 1070 Ti: PowerLimit=100, CoreClkBoost=0,
+MemClkBoost=0, FanMode=0, FanSpeed=100 -> explica ventilador al 99% en reposo
+
+--- XTU ---
+Intel Extreme Tuning Utility 7.3.0.33 instalado, servicio XTU3SERVICE en automatico.
+Cada arranque el log indica: "Initializing Real-Time Turbo Override Access",
+"Initializing RocketLake-Based Turbo Ratio Limit Controls".
+PerformanceSettings.bin modificado el 18/11/2026 15:43.
+Errores recurrentes: Invalid MSR read (RocketLake): TurboPowerOverrideEnable,
+TurboCurrentOverrideEnable, IACoreTurboPowerLimitLock.
+
+--- Contadores de rendimiento ---
+Faltan los conjuntos clasicos: Processor, Memory, PhysicalDisk, LogicalDisk, Process.
+Disponibles: "Informacion del procesador", "Informacion sobre la zona termica", GPU.
+
+--- Evento relevante ---
+26/11/2026 13:25:53 Evento ID 41 (Kernel-Power): apagado/reinicio no limpio.
+
+--- CORRECCION 14:39 (captura de XTU aportada por el usuario) ---
+Intel XTU 7.3.0.33, perfil "Default" seleccionado:
+  Max Core Frequency = 4,54 GHz  (turbo activo)
+  Processor Cache Frequency = 3,80 GHz
+  CPU Utilization = 3 %, Active Core Count = 1
+  Package Temperature = 54 C, Package TDP = 31 W
+  Thermal Throttling = No
+  Power Limit Throttling = No
+  Current/EDP Limit Throttling = No
+  Motherboard VR Thermal Throttling = No
+  PMAX Throttling = No
+  Vmax Stress Throttling = No
+Conclusion: la lectura de 2496 MHz de este log era un artefacto de los
+contadores/WMI de Windows (frecuencia nominal en CPU con CPPC). Turbo SI funciona.
+Hallazgo "CRITICO" reclasificado como CORRECTO. XTU no tiene perfil restrictivo.

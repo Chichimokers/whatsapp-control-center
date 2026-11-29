@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+web/dist/
+*.log
+.env
+research/baileys-probe/auth_info/
+.DS_Store

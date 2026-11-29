@@ -1,0 +1,37 @@
+=== FECHA: 2026-11-26 13:52:53 ===
+=== MEMORIA FISICA / VIRTUAL ===
+
+TotalVisibleMemorySize : 16653396
+FreePhysicalMemory     : 5164464
+TotalVirtualMemorySize : 32382036
+FreeVirtualMemory      : 15926656
+SizeOfSwapFileInBytes  : 
+
+=== ARCHIVO DE PAGINACION ===
+
+Name              : D:\pagefile.sys
+AllocatedBaseSize : 15360
+CurrentUsage      : 48
+PeakUsage         : 49
+
+=== COMPRESION DE MEMORIA ===
+=== TOP PROCESOS MEMORIA ===
+
+Name                  Id  WS_MB Private_MB
+----                  --  ----- ----------
+zen                 2016 742,50     817,80
+zen                16264 671,90     636,50
+zen                18096 611,90     623,60
+opencode-cli       16804 583,80     938,10
+Memory Compression  3556 509,90       1,20
+vmware-vmx         12488 401,80      33,40
+OpenCode            1420 302,10     270,50
+zen                 3176 277,20     377,60
+node               17492 236,10     254,80
+node               17888 234,60     253,00
+node                2536 234,00     259,00
+node               14952 232,20     256,70
+node               13884 232,10     255,00
+node               17584 231,90     256,30
+node               16436 231,50     254,80
+

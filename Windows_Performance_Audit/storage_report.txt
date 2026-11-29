@@ -1,0 +1,41 @@
+=== FECHA: 2026-11-26 13:58:26 ===
+=== SMART / CONFIABILIDAD ===
+
+Disk                   PowerOnHours ReadErrors WriteErrors Wear Temperature Health
+----                   ------------ ---------- ----------- ---- ----------- ------
+FUJITSU MHY2200BH                                                           Healthy
+ST500LT012-1DG142                                                           Healthy
+Patriot M.2 P300 512GB                                                      Healthy
+ST2000DM 001-1CH164                                                         Healthy
+
+=== TRIM ===
+NTFS DisableDeleteNotify = 0  (Deshabilitado)
+ReFS DisableDeleteNotify = 0  (Deshabilitado)
+=== VOLUMENES ===
+
+DriveLetter FileSystemLabel FileSystem DriveType Free_GB Size_GB
+----------- --------------- ---------- --------- ------- -------
+          C                 NTFS       Fixed       23,50  476,29
+          D Nuevo vol       NTFS       Fixed       29,07  465,76
+                            NTFS       Fixed        0,08    0,53
+          E Adriancito      NTFS       Fixed       66,58  186,31
+          H ERNESTICO       NTFS       Fixed      142,90 1863,01
+
+=== DISPOSITIVOS NVMe / ALMACENAMIENTO ===
+
+Status Class     FriendlyName                    InstanceId
+------ -----     ------------                    ----------
+OK     DiskDrive ST500LT012-1DG142               SCSI\DISK&VEN_&PROD_ST500LT012-1DG14\4&12E0196A&0&000000
+OK     DiskDrive ST2000DM 001-1CH164 USB Device  USBSTOR\DISK&VEN_ST2000DM&PROD_001-1CH164&REV_CC27\01E8182F&0
+OK     HDC       Controladora SATA AHCI estándar PCI\VEN_8086&DEV_43D2&SUBSYS_7D221462&REV_11\3&11583659&0&B8
+OK     DiskDrive Patriot M.2 P300 512GB          SCSI\DISK&VEN_NVME&PROD_PATRIOT_M.2_P300\5&9DA8F7E&0&000000
+OK     DiskDrive FUJITSU MHY2200BH               SCSI\DISK&VEN_FUJITSU&PROD_MHY2200BH\4&12E0196A&0&010000
+
+=== TAREAS DE OPTIMIZACION ===
+
+TaskName        TaskPath                          State
+--------        --------                          -----
+ScheduledDefrag \Microsoft\Windows\Defrag\        Ready
+Diagnostics     \Microsoft\Windows\DiskFootprint\ Ready
+StorageSense    \Microsoft\Windows\DiskFootprint\ Ready
+
