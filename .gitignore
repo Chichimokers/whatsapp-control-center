@@ -3,6 +3,7 @@ dist/
 data/
 web/dist/
 *.log
+.env
 research/baileys-probe/auth_info/
 .DS_Store
 config.bat
