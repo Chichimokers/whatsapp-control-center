@@ -125,7 +125,7 @@ export class BaileysProvider implements WhatsAppProvider {
 
       let version = DEFAULT_CONNECTION_CONFIG.version
       try {
-        const latest = await fetchLatestBaileysVersion()
+        const latest = await fetchLatestBaileysVersion({ timeout: 8000 })
         if (latest?.version?.length) version = latest.version
       } catch (err) {
         log.warn({ err }, 'no se pudo consultar la versión de WA Web; se usa la versión integrada')
