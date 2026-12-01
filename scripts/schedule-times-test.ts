@@ -3,7 +3,7 @@ import { prisma } from '../server/src/db.js'
 import { scheduler } from '../server/src/services/SchedulerService.js'
 import { jobQueue } from '../server/src/services/JobQueueService.js'
 
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const out: string[] = []
 let ok = true
 const check = (name: string, condition: boolean, detail = '') => {

@@ -2,7 +2,7 @@
 import sharp from 'sharp'
 import { PrismaClient } from '@prisma/client'
 
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const prisma = new PrismaClient()
 const results = []
 let ok = true

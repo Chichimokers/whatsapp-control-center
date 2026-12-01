@@ -1,7 +1,7 @@
 /** Reintenta todos los destinatarios fallidos/processing y espera a que terminen. */
 import { prisma } from '../server/src/db.js'
 
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const bad = await prisma.postRecipient.findMany({
   where: { status: { in: ['failed', 'processing'] } },
   select: { postId: true, status: true, error: true },

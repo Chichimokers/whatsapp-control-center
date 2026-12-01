@@ -1,7 +1,7 @@
 /** Prueba de programacion CRON en estados y campanas (sin enviar nada a WhatsApp). */
 import { PrismaClient } from '@prisma/client'
 
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const prisma = new PrismaClient()
 const out = []
 let ok = true

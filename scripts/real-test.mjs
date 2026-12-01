@@ -7,7 +7,7 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import sharp from 'sharp'
 
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const GROUP_JID = process.env.TEST_GROUP_JID ?? '120363315135953326@g.us'
 const delay = ms => new Promise(r => setTimeout(r, ms))
 

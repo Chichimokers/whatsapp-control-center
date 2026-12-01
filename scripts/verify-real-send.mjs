@@ -1,5 +1,5 @@
 /** Verificación real: publica un estado y envía una foto al grupo ALe. */
-const BASE = 'http://127.0.0.1:3000/api'
+const BASE = `http://127.0.0.1:${process.env.WACC_PORT ?? 3000}/api`
 const MEDIA_ID = 'cmwv0l40h000pvi6wst27nhjc'
 const GROUP_JID = '120363315135953326@g.us'
 const delay = ms => new Promise(r => setTimeout(r, ms))
